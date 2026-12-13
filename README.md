@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://www.alikhn.com"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-alikhn.com-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
   <a href="https://www.linkedin.com/in/alikhan-tech"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-alikhan--tech-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="mailto:alikhn.contact@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Get%20in%20touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
+  <a href="mailto:contact@alikhn.com"><img alt="Email" src="https://img.shields.io/badge/Email-Get%20in%20touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </p>
 
 ---
@@ -51,6 +51,6 @@ More case studies and write-ups are on [alikhn.com](https://www.alikhn.com) and 
 
 ### Let's work together
 
-Have a website, automation or SEO project in mind? Reach me through [alikhn.com](https://www.alikhn.com), [LinkedIn](https://www.linkedin.com/in/alikhan-tech) or [email](mailto:alikhn.contact@gmail.com).
+Have a website, automation or SEO project in mind? Reach me through [alikhn.com](https://www.alikhn.com), [LinkedIn](https://www.linkedin.com/in/alikhan-tech) or [email](mailto:contact@alikhn.com).
 
 <p align="center"><sub>📍 Khyber Pakhtunkhwa, Pakistan · working with clients worldwide</sub></p>
