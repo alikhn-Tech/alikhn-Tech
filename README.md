@@ -1,8 +1,8 @@
 <h1 align="center">Hi, I'm Ali Khan 👋</h1>
 
 <p align="center">
-  <b>Software Developer · SEO &amp; AI Automation Specialist</b><br/>
-  Junior Software Engineer and Co-Founder at <a href="https://www.webistic.co/">Webistic Marketing Solutions</a>
+  <b>AI Automation &amp; n8n · AI Chatbots · Websites · Google Ads</b><br/>
+  Co-Founder, Growth &amp; Technology at <a href="https://www.webistic.co/">Webistic Marketing Solutions</a>
 </p>
 
 <p align="center">
@@ -55,7 +55,7 @@ I help small and growing businesses in the **UK, US, Canada and Europe** get mor
     <td width="50%" valign="top">
       <a href="https://7daysready.co.uk/"><img src="assets/7daysready.jpg" alt="7DaysReady driving lessons website"></a><br/>
       <b><a href="https://7daysready.co.uk/">7DaysReady</a></b><br/>
-      Website and Google Ads campaign for a UK driving-lessons business
+      Website and Google Ads campaign for a UK driving-lessons business that brought 55 calls in its first month
     </td>
     <td width="50%" valign="top">
       <a href="https://parkstoneminibuses.com/"><img src="assets/parkstone.jpg" alt="Parkstone Minibuses website"></a><br/>
