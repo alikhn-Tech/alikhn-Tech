@@ -81,6 +81,33 @@ I help small and growing businesses in the **UK, US, Canada and Europe** get mor
 
 [**alikhn.com**](https://www.alikhn.com) ([source](https://github.com/alikhn-Tech/portfolio)) is built with Next.js, React, TypeScript, Tailwind CSS and Sanity CMS on Vercel, with structured data and technical SEO.
 
+### ⭐ Free AI agent skills
+
+**[ai-agent-skills](https://github.com/alikhn-Tech/ai-agent-skills)**: 31 free, MIT-licensed skills for Claude Code and claude.ai, one install. Each one drafts and checks; none of them sends, posts or pays without your approval.
+
+**Freelance sales and admin**
+
+| Repo | What it does |
+|---|---|
+| [upwork-proposal-writer](https://github.com/alikhn-Tech/upwork-proposal-writer) | Upwork, Fiverr and LinkedIn proposals and freelance contracts from real facts |
+| [upwork-job-finder](https://github.com/alikhn-Tech/upwork-job-finder) | Fresh, good-fit freelance jobs from the last 7 days, scored |
+| [resume-tailor](https://github.com/alikhn-Tech/resume-tailor) | Tailor your resume or CV to one job without inventing anything |
+| [freelance-contract-review](https://github.com/alikhn-Tech/freelance-contract-review) | Contract risk checklist that blocks sending until a lawyer signs off |
+| [email-follow-up-assistant](https://github.com/alikhn-Tech/email-follow-up-assistant) | 7-stage email pipeline with drafted replies and follow-ups |
+| [freelance-invoice-generator](https://github.com/alikhn-Tech/freelance-invoice-generator) | Contract-matched invoices and an overdue tracker |
+| [client-onboarding-agent](https://github.com/alikhn-Tech/client-onboarding-agent) | Kickoff agenda, discovery questions, 30-60-90 plan, welcome email |
+| [fiverr-sales-agent](https://github.com/alikhn-Tech/fiverr-sales-agent) | Fiverr scam check, buyer replies and custom offers |
+| [linkedin-post-writer](https://github.com/alikhn-Tech/linkedin-post-writer) | LinkedIn posts, hooks and profile rewrite for freelancers |
+
+**Marketing, SEO and websites**
+
+| Repo | What it does |
+|---|---|
+| [seo-keyword-research](https://github.com/alikhn-Tech/seo-keyword-research) | Keyword research, clusters and page maps for SEO, AEO and GEO |
+| [product-description-generator](https://github.com/alikhn-Tech/product-description-generator) | SEO product pages and captions for Shopify and small brands |
+| [instagram-reels-agent](https://github.com/alikhn-Tech/instagram-reels-agent) | Five skills for reel hooks, ffmpeg editing, trending sounds and captions |
+| [website-security-audit](https://github.com/alikhn-Tech/website-security-audit) | Safe, passive OWASP Top 10 check with plain-English fixes |
+
 ### Recently
 
 - 📝 New on the blog: [WhatsApp Automation for Small Businesses: A Practical Guide with n8n and AI](https://www.alikhn.com/blog/whatsapp-automation-small-business-n8n-ai)
