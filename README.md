@@ -110,7 +110,9 @@ I help small and growing businesses in the **UK, US, Canada and Australia** get 
 
 ### Recently
 
-- 📝 New on the blog: [WhatsApp Automation for Small Businesses: A Practical Guide with n8n and AI](https://www.alikhn.com/blog/whatsapp-automation-small-business-n8n-ai)
+- 🔔 New service: [Automated appointment reminders](https://www.alikhn.com/services/appointment-reminders) by WhatsApp, SMS or email
+- 📝 [WhatsApp Automated Messages for Small Businesses: A Simple Guide](https://www.alikhn.com/blog/whatsapp-automated-messages-small-business)
+- ⚡ [How to Check Your Small Business Website Speed in 5 Minutes](https://www.alikhn.com/blog/small-business-website-speed-check)
 
 ### Let's work together
 
