@@ -16,7 +16,7 @@
 
 ### What I do
 
-I help small and growing businesses in the **UK, US, Canada and Europe** get more from the web:
+I help small and growing businesses in the **UK, US, Canada and Australia** get more from the web:
 
 - 🌐 **Websites and web apps**: fast, SEO-friendly sites built with Next.js, React, TypeScript and Tailwind CSS.
 - 🤖 **AI and workflow automation**: n8n workflows, AI chatbots, WhatsApp automation and API integrations that take repetitive work off a team's plate.
